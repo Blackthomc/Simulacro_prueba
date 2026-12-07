@@ -11,7 +11,7 @@
 
 
 </head>
-<body class="">
+<body class="bg-[#0F1720] text-white font-['Poppins'] antialiased">
 
   <header class="sticky top-0 z-50 bg-[#0F1720]/90 backdrop-blur-md border-b border-white/5">
     <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between">
@@ -39,5 +39,36 @@
       </nav>
     </div>
   </header>
+
+      <section id="inicio" class="py-20 md:py-32 px-6 text-center bg-[#0F1720] bg-radial from-slate-800/40 via-[#0F1720] to-[#0F1720]"></section>
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight">
+          <span class="block text-amber-400">Espacios que impulsan</span
+          <span class="block text-white mt-1">tu forma de trabajar</span>
+        </h1>
+        
+        <p class="mt-6 text-slate-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+          Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.
+        </p>
+
+        <form class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto" novalidate>
+          <div class="w-full sm:flex-1">
+            <input
+              class="w-full px-5 py-3 rounded-full bg-slate-900/60 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition"
+              aria-label="Correo electrónico"
+              aria-invalid="false"
+              placeholder="tucorreo@ejemplo.com"
+              type="email"
+            />
+          </div>
+          <button 
+            class="w-full sm:w-auto px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition cursor-pointer whitespace-nowrap" 
+            type="submit"
+          >
+            Reservar visita
+          </button>
+        </form>
+      </div>
+    </section>
  </body>
 </html>
