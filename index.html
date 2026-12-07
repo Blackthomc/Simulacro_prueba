@@ -149,36 +149,80 @@
         </form>
       </div>
     </section>
-
-<section id="opiniones" class="scroll-mt-20 w-full max-w-3xl mx-auto px-6 py-16 md:py-24 text-center">
-  <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Opiniones</h2>
-  <div class="group/car">
-    <input type="radio" name="opinion" id="op1" class="sr-only" aria-label="Opinión 1" checked>
-    <input type="radio" name="opinion" id="op2" class="sr-only" aria-label="Opinión 2">
-    <input type="radio" name="opinion" id="op3" class="sr-only" aria-label="Opinión 3">
-    <div class="overflow-hidden rounded-2xl bg-[#161F2C] border border-slate-800">
-      <div class="flex transition-transform duration-500 motion-reduce:transition-none group-has-[#op2:checked]/car:-translate-x-full group-has-[#op3:checked]/car:-translate-x-[200%]">
-        <figure class="invisible group-has-[#op1:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
-          <blockquote class="text-slate-300">“Me concentro mucho más que en casa.”</blockquote>
-          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, freelance</figcaption>
-        </figure>
-        <figure class="invisible group-has-[#op2:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
-          <blockquote class="text-slate-300">“Las salas siempre están listas para nuestras llamadas.”</blockquote>
-          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, startup</figcaption>
-        </figure>
-        <figure class="invisible group-has-[#op3:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
-          <blockquote class="text-slate-300">“La oficina privada nos permitió crecer sin complicaciones.”</blockquote>
-          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, equipo remoto</figcaption>
-        </figure>
+<section id="opiniones" class="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+  <span class="inline-block rounded-full bg-[#FFB347]/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#FFB347] mb-4">Opiniones</span>
+  <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight mb-8">Lo que dice nuestra comunidad</h2>
+  <div class="group/c">
+    <input type="radio" name="testimonio" id="t1" class="sr-only" aria-label="Opinión 1" checked>
+    <input type="radio" name="testimonio" id="t2" class="sr-only" aria-label="Opinión 2">
+    <input type="radio" name="testimonio" id="t3" class="sr-only" aria-label="Opinión 3">
+    <div class="overflow-hidden">
+      <div class="flex gap-3 transition-transform duration-500 group-has-[#t2:checked]/c:-translate-x-[calc(80%+0.75rem)] group-has-[#t3:checked]/c:-translate-x-[calc(160%+1.5rem)] md:translate-x-0!">
+      <figure class="w-[80%] shrink-0 md:w-auto md:flex-1 rounded-2xl bg-[#1B2535] p-6 text-slate-400 group-has-[#t1:checked]/c:bg-[#FFB347] group-has-[#t1:checked]/c:text-slate-950">
+        <figcaption class="flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#0F1720] font-bold text-[#FFB347]">LM</span>
+          <span class="text-sm"><strong class="block">Laura Mejía</strong>Diseñadora freelance</span>
+        </figcaption>
+        <blockquote class="mt-4 text-sm">“Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.”</blockquote>
+      </figure>
+      <figure class="w-[80%] shrink-0 md:w-auto md:flex-1 rounded-2xl bg-[#1B2535] p-6 text-slate-400 group-has-[#t2:checked]/c:bg-[#FFB347] group-has-[#t2:checked]/c:text-slate-950">
+        <figcaption class="flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#0F1720] font-bold text-[#FFB347]">AC</span>
+          <span class="text-sm"><strong class="block">Nombre de ejemplo</strong>Cargo de ejemplo</span>
+        </figcaption>
+        <blockquote class="mt-4 text-sm">“Escribe aquí la segunda opinión.”</blockquote>
+      </figure>
+      <figure class="w-[80%] shrink-0 md:w-auto md:flex-1 rounded-2xl bg-[#1B2535] p-6 text-slate-400 group-has-[#t3:checked]/c:bg-[#FFB347] group-has-[#t3:checked]/c:text-slate-950">
+        <figcaption class="flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#0F1720] font-bold text-[#FFB347]">NE</span>
+          <span class="text-sm"><strong class="block">Nombre de ejemplo</strong>Cargo de ejemplo</span>
+        </figcaption>
+        <blockquote class="mt-4 text-sm">“Escribe aquí la tercera opinión.”</blockquote>
+      </figure>
       </div>
     </div>
-    <div class="flex justify-center gap-2 mt-6">
-      <label for="op1" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op1:checked]/car:w-8 group-has-[#op1:checked]/car:bg-amber-400 group-has-[#op1:focus-visible]/car:outline-2 group-has-[#op1:focus-visible]/car:outline-offset-2"></label>
-      <label for="op2" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op2:checked]/car:w-8 group-has-[#op2:checked]/car:bg-amber-400 group-has-[#op2:focus-visible]/car:outline-2 group-has-[#op2:focus-visible]/car:outline-offset-2"></label>
-      <label for="op3" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op3:checked]/car:w-8 group-has-[#op3:checked]/car:bg-amber-400 group-has-[#op3:focus-visible]/car:outline-2 group-has-[#op3:focus-visible]/car:outline-offset-2"></label>
+    <div class="mt-8 flex justify-center gap-3 text-white md:hidden">
+      <label for="t1" class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#1B2535] text-sm font-bold group-has-[#t1:checked]/c:bg-[#FFB347] group-has-[#t1:checked]/c:text-slate-950 group-has-[#t1:focus-visible]/c:outline-2">1</label>
+      <label for="t2" class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#1B2535] text-sm font-bold group-has-[#t2:checked]/c:bg-[#FFB347] group-has-[#t2:checked]/c:text-slate-950 group-has-[#t2:focus-visible]/c:outline-2">2</label>
+      <label for="t3" class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#1B2535] text-sm font-bold group-has-[#t3:checked]/c:bg-[#FFB347] group-has-[#t3:checked]/c:text-slate-950 group-has-[#t3:focus-visible]/c:outline-2">3</label>
     </div>
   </div>
 </section>
+<section id="precios" class="mx-auto w-full max-w-6xl px-6 py-16 md:py-24">
+  <div class="text-center">
+    <span class="inline-block rounded-full bg-[#FFB347]/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#FFB347] mb-4">Precios</span>
+    <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight mb-8">Elige el plan que se ajusta a ti</h2>
+  </div>
+  <div class="flex flex-col gap-4 md:flex-row">
+      <article class="flex flex-1 flex-col rounded-2xl bg-[#1B2535] p-6 border border-slate-800">
+        <h3 class="text-lg font-bold text-white">Pase Diario</h3>
+        <p class="mt-2 text-sm text-slate-400">Un puesto libre por un día.</p>
+        <p class="mt-auto pt-6 text-2xl font-bold text-white">$ Por definir</p>
+        <a href="#inicio" class="mt-4 rounded-full bg-[#FFB347] py-3 text-center text-sm font-semibold text-slate-950">Reservar visita</a>
+      </article>
+      <article class="flex flex-1 flex-col rounded-2xl bg-[#1B2535] p-6 border-2 border-[#FFB347]">
+        <span class="self-start rounded-full bg-[#FFB347] px-3 py-1 text-xs font-bold text-slate-950 mb-3">Popular</span>
+        <h3 class="text-lg font-bold text-white">Membresía Flex</h3>
+        <p class="mt-2 text-sm text-slate-400">Tu escritorio cuando lo necesites.</p>
+        <p class="mt-auto pt-6 text-2xl font-bold text-white">$ Por definir</p>
+        <a href="#inicio" class="mt-4 rounded-full bg-[#FFB347] py-3 text-center text-sm font-semibold text-slate-950">Reservar visita</a>
+      </article>
+      <article class="flex flex-1 flex-col rounded-2xl bg-[#1B2535] p-6 border border-slate-800">
+        <h3 class="text-lg font-bold text-white">Oficina Privada</h3>
+        <p class="mt-2 text-sm text-slate-400">Un espacio cerrado para tu equipo.</p>
+        <p class="mt-auto pt-6 text-2xl font-bold text-white">$ Por definir</p>
+        <a href="#inicio" class="mt-4 rounded-full bg-[#FFB347] py-3 text-center text-sm font-semibold text-slate-950">Reservar visita</a>
+      </article>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-white/5 px-6 py-8 text-center text-sm text-slate-400">
+  <p class="font-bold text-white">Altura <span class="font-normal text-[#FFB347]">Cowork</span></p>
+  <p class="mt-2">El Poblado, Laureles y Envigado</p>
+  <p class="mt-2">© 2026 Altura Cowork</p>
+</footer>
+
   </main>
 </body>
 </html>
