@@ -4,32 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Altura Cowork</title>
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-[#0F1720] text-white font-['Poppins'] antialiased">
 
+  <!-- HEADER -->
   <header class="sticky top-0 z-50 bg-[#0F1720]/90 backdrop-blur-md border-b border-white/5">
     <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between">
       <a class="text-lg font-bold tracking-tight text-white" href="#inicio">
         Altura <span class="font-normal text-slate-400 text-sm">Cowork</span>
       </a>
-      <button 
-        class="md:hidden flex items-center gap-2 px-4 py-1.5 rounded-full border border-slate-700 text-sm font-medium text-white hover:border-amber-400 transition cursor-pointer" 
-        aria-expanded="false" 
-        aria-label="Abrir menú" 
-        type="button"
-      >
-       <span class="text-lg leading-none" aria-hidden="true">≡</span>
+      <input type="checkbox" id="menu" class="peer sr-only" aria-label="Abrir menú">
+      <label for="menu" class="md:hidden peer-focus-visible:outline-2 flex items-center gap-2 px-4 py-1.5 rounded-full border border-slate-700 text-sm font-medium text-white hover:border-amber-400 transition cursor-pointer">
+        <span class="text-lg leading-none" aria-hidden="true">≡</span>
         Menú
-      </button>
-
-
-      <nav aria-label="Navegación principal" class="w-full md:w-auto mt-4 md:mt-0 flex flex-col md:flex-row gap-4 md:gap-8 text-sm text-slate-400">
+      </label>
+      <nav aria-label="Navegación principal" class="w-full md:w-auto mt-4 md:mt-0 hidden peer-checked:flex md:flex flex-col md:flex-row gap-4 md:gap-8 text-sm text-slate-400">
         <a href="#inicio" class="hover:text-white transition">Inicio</a>
         <a href="#nosotros" class="hover:text-white transition">Nosotros</a>
         <a href="#espacios" class="hover:text-white transition">Espacios</a>
@@ -40,63 +31,154 @@
     </div>
   </header>
 
-      <section id="inicio" class="py-20 md:py-32 px-6 text-center bg-[#0F1720] bg-radial from-slate-800/40 via-[#0F1720] to-[#0F1720]"></section>
-      <div class="max-w-3xl mx-auto">
+  <main>
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="inicio" class="w-full py-20 md:py-32 px-6 text-center bg-[#0F1720]">
+      <div class="max-w-3xl mx-auto flex flex-col items-center">
         <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight">
           <span class="block text-amber-400">Espacios que impulsan</span>
           <span class="block text-white mt-1">tu forma de trabajar</span>
         </h1>
-        
         <p class="mt-6 text-slate-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
           Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.
         </p>
-
-        <form class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto" novalidate>
+        <form class="mt-10 w-full flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
           <div class="w-full sm:flex-1">
-            <input
-              class="w-full px-5 py-3 rounded-full bg-slate-900/60 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition"
-              aria-label="Correo electrónico"
-              aria-invalid="false"
-              placeholder="tucorreo@ejemplo.com"
-              type="email"
-            />
+            <input class="w-full px-5 py-3 rounded-full bg-slate-900/60 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition" aria-label="Correo electrónico" aria-invalid="false" placeholder="tucorreo@ejemplo.com" type="email" required />
           </div>
-          <button 
-            class="w-full sm:w-auto px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition cursor-pointer whitespace-nowrap" 
-            type="submit"
-          >
-            Reservar visita
-          </button>
+          <button class="w-full sm:w-auto px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition cursor-pointer whitespace-nowrap flex items-center justify-center" type="submit">Reservar visita</button>
         </form>
       </div>
     </section>
 
-     <div id="nosotros" class="max-w-6xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-      <div>
-        <span class="inline-block px-3 py-1 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">
-          Nosotros
-        </span>
-        <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight">
-          Un lugar pensado para concentrarte y conectar
-        </h2>
+    <section id="nosotros" class="scroll-mt-20 w-full max-w-6xl mx-auto px-6 py-16 md:py-24 flex flex-col md:flex-row items-center gap-12">
+      <div class="w-full md:w-1/2 flex flex-col items-start">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">Nosotros</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight">Un lugar pensado para concentrarte y conectar</h2>
         <p class="mt-4 text-slate-400 text-sm sm:text-base leading-relaxed">
           Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.
         </p>
-        <a 
-          class="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition" 
-          href="#espacios"
-        >
-          Ver espacios
-          <span aria-hidden="true">→</span>
-       </a>
+        <a class="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition" href="#espacios">Ver espacios <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="w-full md:w-1/2 relative">
+        <img class="w-full h-auto rounded-2xl shadow-lg object-cover" src="./img/espace.jpg" alt="Ilustración de personas trabajando en Altura" />
+        <div class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
       </div>
     </section>
-     <img 
-          class="w-full rounded-2xl shadow-lg object-cover" 
-          src="./img/espace.jpg" 
-          alt="Ilustración de personas trabajando en Altura"
-        />
-        <div class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10 pointer-events-none"></div>
-    
- </body>
+
+    <!-- SECCIÓN 3: ESPACIOS -->
+    <section id="espacios" class="scroll-mt-20 w-full max-w-6xl mx-auto px-6 py-16 md:py-24 flex flex-col md:flex-row items-start gap-12">
+      <div class="w-full md:w-5/12 flex flex-col items-start">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">Espacios</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight">Planes para cada etapa de tu equipo</h2>
+        <p class="mt-4 text-slate-400 text-sm sm:text-base leading-relaxed">Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
+      </div>
+      <div class="w-full md:w-7/12 flex flex-col gap-4">
+        <article class="flex items-start gap-5 p-6 rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+          <span class="shrink-0 w-12 h-12 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center">
+            <svg class="w-6 h-6 stroke-current fill-none" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"></rect><path d="M9 20h6M12 16v4"></path></svg>
+          </span>
+          <div class="flex flex-col">
+            <h3 class="text-base font-bold text-white">Escritorio flexible</h3>
+            <p class="mt-1 text-sm text-slate-400 leading-relaxed">Elige cualquier puesto libre y trabaja el día que quieras.</p>
+          </div>
+        </article>
+        <article class="flex items-start gap-5 p-6 rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+          <span class="shrink-0 w-12 h-12 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center">
+            <svg class="w-6 h-6 stroke-current fill-none" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="3.5"></circle><path d="m10.5 11.5 7-7M15 7l2 2M17 5l2 2"></path></svg>
+          </span>
+          <div class="flex flex-col">
+            <h3 class="text-base font-bold text-white">Oficina privada</h3>
+            <p class="mt-1 text-sm text-slate-400 leading-relaxed">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
+          </div>
+        </article>
+        <article class="flex items-start gap-5 p-6 rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+          <span class="shrink-0 w-12 h-12 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center">
+            <svg class="w-6 h-6 stroke-current fill-none" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"></circle><circle cx="16.5" cy="10" r="2.5"></circle><path d="M3.5 19c.6-3.2 2.4-5 5.5-5s4.9 1.8 5.5 5M14 15c3.5-.5 5.7 1 6.5 4"></path></svg>
+          </span>
+          <div class="flex flex-col">
+            <h3 class="text-base font-bold text-white">Salas de reunión</h3>
+            <p class="mt-1 text-sm text-slate-400 leading-relaxed">Resérvalas por horas, con pantalla y videollamada listas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="preguntas" class="scroll-mt-20 w-full max-w-6xl mx-auto px-6 py-16 md:py-24 flex flex-col md:flex-row items-start gap-12">
+      <div class="w-full md:w-7/12 flex flex-col">
+        <span class="self-start px-3 py-1 rounded-full bg-amber-400/10 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">FAQ</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-white leading-tight mb-8">Preguntas frecuentes</h2>
+        <div class="flex flex-col gap-4">
+          <article class="rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+            <details class="group">
+            <summary class="list-none [&::-webkit-details-marker]:hidden w-full px-6 py-5 flex items-center justify-between gap-4 text-left font-medium text-white text-sm sm:text-base cursor-pointer">
+              <span>¿Puedo visitar antes de pagar?</span>
+              <span class="w-7 h-7 rounded-full bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg font-bold shrink-0 group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="px-6 pb-5 text-sm text-slate-400">Escribe aquí la respuesta.</p>
+            </details>
+          </article>
+          <article class="rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+            <details class="group">
+            <summary class="list-none [&::-webkit-details-marker]:hidden w-full px-6 py-5 flex items-center justify-between gap-4 text-left font-medium text-white text-sm sm:text-base cursor-pointer">
+              <span>¿Qué incluye la membresía?</span>
+              <span class="w-7 h-7 rounded-full bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg font-bold shrink-0 group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="px-6 pb-5 text-sm text-slate-400">Escribe aquí la respuesta.</p>
+            </details>
+          </article>
+          <article class="rounded-2xl bg-[#161F2C] border border-slate-800/80 hover:border-slate-700 transition">
+            <details class="group">
+            <summary class="list-none [&::-webkit-details-marker]:hidden w-full px-6 py-5 flex items-center justify-between gap-4 text-left font-medium text-white text-sm sm:text-base cursor-pointer">
+              <span>¿Puedo cambiar de plan?</span>
+              <span class="w-7 h-7 rounded-full bg-amber-400/10 text-amber-400 flex items-center justify-center text-lg font-bold shrink-0 group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <p class="px-6 pb-5 text-sm text-slate-400">Escribe aquí la respuesta.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+      <div class="w-full md:w-5/12 p-8 rounded-3xl bg-[#161F2C] border border-slate-800/80 shadow-xl flex flex-col">
+        <h3 class="text-xl sm:text-2xl font-bold text-white">¿Quieres conocer Altura?</h3>
+        <p class="mt-3 text-slate-400 text-sm leading-relaxed">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+        <form class="mt-6 flex flex-col gap-3">
+          <div class="w-full">
+            <input class="w-full px-5 py-3 rounded-full bg-slate-900/80 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 transition" aria-label="Correo electrónico" placeholder="tucorreo@ejemplo.com" type="email" required />
+          </div>
+          <button class="w-full px-6 py-3 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-sm transition cursor-pointer flex items-center justify-center" type="submit">Suscribirme</button>
+        </form>
+      </div>
+    </section>
+
+<section id="opiniones" class="scroll-mt-20 w-full max-w-3xl mx-auto px-6 py-16 md:py-24 text-center">
+  <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Opiniones</h2>
+  <div class="group/car">
+    <input type="radio" name="opinion" id="op1" class="sr-only" aria-label="Opinión 1" checked>
+    <input type="radio" name="opinion" id="op2" class="sr-only" aria-label="Opinión 2">
+    <input type="radio" name="opinion" id="op3" class="sr-only" aria-label="Opinión 3">
+    <div class="overflow-hidden rounded-2xl bg-[#161F2C] border border-slate-800">
+      <div class="flex transition-transform duration-500 motion-reduce:transition-none group-has-[#op2:checked]/car:-translate-x-full group-has-[#op3:checked]/car:-translate-x-[200%]">
+        <figure class="invisible group-has-[#op1:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
+          <blockquote class="text-slate-300">“Me concentro mucho más que en casa.”</blockquote>
+          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, freelance</figcaption>
+        </figure>
+        <figure class="invisible group-has-[#op2:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
+          <blockquote class="text-slate-300">“Las salas siempre están listas para nuestras llamadas.”</blockquote>
+          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, startup</figcaption>
+        </figure>
+        <figure class="invisible group-has-[#op3:checked]/car:visible w-full shrink-0 p-8 transition-all duration-500">
+          <blockquote class="text-slate-300">“La oficina privada nos permitió crecer sin complicaciones.”</blockquote>
+          <figcaption class="mt-4 text-amber-400 text-sm">Persona de ejemplo, equipo remoto</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="flex justify-center gap-2 mt-6">
+      <label for="op1" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op1:checked]/car:w-8 group-has-[#op1:checked]/car:bg-amber-400 group-has-[#op1:focus-visible]/car:outline-2 group-has-[#op1:focus-visible]/car:outline-offset-2"></label>
+      <label for="op2" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op2:checked]/car:w-8 group-has-[#op2:checked]/car:bg-amber-400 group-has-[#op2:focus-visible]/car:outline-2 group-has-[#op2:focus-visible]/car:outline-offset-2"></label>
+      <label for="op3" class="h-3 w-3 rounded-full bg-slate-700 cursor-pointer group-has-[#op3:checked]/car:w-8 group-has-[#op3:checked]/car:bg-amber-400 group-has-[#op3:focus-visible]/car:outline-2 group-has-[#op3:focus-visible]/car:outline-offset-2"></label>
+    </div>
+  </div>
+</section>
+  </main>
+</body>
 </html>
